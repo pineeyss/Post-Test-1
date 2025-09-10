@@ -78,5 +78,5 @@ jika pengguna memilih menu nomor 3, maka pengguna akan diminta untuk memilih nom
 ### <img width="830" height="752" alt="image" src="https://github.com/user-attachments/assets/43446ce0-d791-4c71-a239-b6ae0f8d825e" />
 jika pengguna memilih menu nomor 4, maka pengguna akan diminta untuk memilih nomor destinasi yang ingin dihapus, lalu nomor yang terpilih akan otomatis terhapus datanya.
 
-### <img width="830" height="752" alt="image" src="https://github.com/user-attachments/assets/ec5662bc-d7c6-4a5c-949d-97d07aeea500" />
+### <img width="594" height="243" alt="Tangkapan Layar 2025-09-10 pukul 12 19 28" src="https://github.com/user-attachments/assets/c056daf3-432b-48a4-9c05-957e28899563" />
 dan yang terakhir, jika pengguna memilih menu nomor 5, maka pengguna akan keluar dari program tersebut.
