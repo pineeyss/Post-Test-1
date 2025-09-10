@@ -66,4 +66,17 @@ digunakan untuk membaca input dari pengguna.
 ### <img width="840" height="238" alt="image" src="https://github.com/user-attachments/assets/8945e9d7-0bf1-4978-837d-3a35faaeb38a" />
 saat program dijalankan maka akan tampil 5 pilihan, pengguna diminta memilih nomor menu untuk menjalankan perintah yang diinginkan.
 
-### 
+### <img width="558" height="391" alt="Tangkapan Layar 2025-09-10 pukul 10 19 23" src="https://github.com/user-attachments/assets/3322b44e-d59b-49c1-a3ae-81736cb6aaad" />
+jika pengguna memilih menu nomor 1, maka akan ditampilkan daftar destinasi wisata yang sudah ke data.
+
+### <img width="844" height="456" alt="image" src="https://github.com/user-attachments/assets/abac877d-9ed5-435d-b161-93242f32f7ad" />
+jika pengguna memilih menu nomor 2, maka pengguna akan diminta untuk memasukan nama wisata, harga tiket yang akan ditambahkan.
+
+### <img width="832" height="860" alt="image" src="https://github.com/user-attachments/assets/e84150fa-0bef-47b1-9a34-352c8adde445" />
+jika pengguna memilih menu nomor 3, maka pengguna akan diminta untuk memilih nomor destinasi yang ingin di ubah, lalu memasukan nama wisata dan harga tiket yang baru.
+
+### <img width="830" height="752" alt="image" src="https://github.com/user-attachments/assets/43446ce0-d791-4c71-a239-b6ae0f8d825e" />
+jika pengguna memilih menu nomor 4, maka pengguna akan diminta untuk memilih nomor destinasi yang ingin dihapus, lalu nomor yang terpilih akan otomatis terhapus datanya.
+
+### <img width="830" height="752" alt="image" src="https://github.com/user-attachments/assets/ec5662bc-d7c6-4a5c-949d-97d07aeea500" />
+dan yang terakhir, jika pengguna memilih menu nomor 5, maka pengguna akan keluar dari program tersebut.
